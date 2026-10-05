@@ -2,13 +2,14 @@
 
 ### ¿Neuromapa cambia mis notas?
 
-No. Solo las lee. Cuando encuentra un problema se lo cuenta a Claude, y es Claude quien las arregla si vos se lo
-pedís. Hasta el repaso de la noche solo **propone**: se aplica lo que apruebes.
+No por su cuenta. Las lee, y cuando encuentra un problema se lo cuenta a Claude, que las arregla si vos se lo pedís.
+El repaso de la noche solo **propone**: cambia una nota recién cuando aprobás ese arreglo.
 
 ### ¿Manda algo a internet?
 
 No. No tiene telemetría ni servidor propio, y el mapa anda sin conexión. Lo único que sale es lo que Claude lee en tu
-charla, como cualquier archivo que Claude abre. Más en [Privacidad](Privacidad).
+charla, como cualquier archivo que Claude abre. La única excepción: si faltaran las dos bibliotecas que vienen
+adentro, la página las pide a `cdn.jsdelivr.net`. Más en [Privacidad](Privacidad).
 
 ### ¿Cuesta plata?
 

@@ -2,18 +2,30 @@
 
 **Nada sale de tu computadora.** Neuromapa no tiene telemetría ni servidor propio. El servidor del mapa escucha solo
 en tu propia computadora (`127.0.0.1`) y pide una clave. Las dos bibliotecas que usa la página vienen adentro, así que
-el mapa anda sin internet.
+el mapa anda sin internet. Solo si faltaran esos archivos, la página las pide a `cdn.jsdelivr.net`, con una huella que
+el navegador comprueba antes de usarlas.
 
 ## Qué lee
 
-- **Tus notas**: la memoria de Claude Code, tus `CLAUDE.md` y las carpetas que sumes. Solo las lee: **nunca escribe en
-  ellas**. Cuando encuentra un problema, se lo cuenta a Claude, y es Claude quien puede arreglarlo si vos se lo pedís.
+- **Tus notas**: la memoria de Claude Code, tus `CLAUDE.md` y las carpetas que sumes. **No escribe en ellas por su
+  cuenta**. Cuando encuentra un problema, se lo cuenta a Claude, y es Claude quien puede arreglarlo si vos se lo pedís.
+  El repaso de la noche solo propone arreglos: cambia una nota recién cuando aprobás ese arreglo.
 - **Las charlas que guarda Claude Code**, para contar tokens y errores y para aprender qué archivos se usan juntos. No
   las copia ni las manda a ningún lado. Al aprender saca solo qué archivos se leyeron o editaron juntos, nunca lo que
   dicen.
 - **Cuando le pedís buscar en las charlas viejas**, lee lo que escribiste vos y lo que respondió Claude (nunca lo que
   devolvieron las herramientas, los comandos ni lo que Claude piensa por dentro), no guarda copia y tapa lo que parece
   una clave antes de mostrarlo.
+
+## Qué corre en tu PC
+
+- Los hooks de Claude Code corren los programas de Neuromapa con tu Python.
+- El médico lee la historia de tus proyectos con `git`, solo para leer. El historial guarda las versiones de tus notas
+  con `git`, en un repositorio propio dentro de la carpeta de datos.
+- `/neuromapa:abrir` levanta el servidor del mapa y abre tu navegador.
+- El índice de búsqueda y la lista de problemas se rearman en segundo plano.
+- El repaso de la noche con Claude, si lo prendés, corre tu `claude`.
+- El código de la carpeta `demo/` es de proyectos inventados y no se ejecuta.
 
 ## Qué guarda (en su carpeta de datos)
 
