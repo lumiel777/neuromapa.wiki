@@ -1,0 +1,71 @@
+# Configurar tus proyectos
+
+**Sin configurar nada, Neuromapa ya anda:** lee la memoria de cada proyecto donde abriste Claude Code
+(`~/.claude/projects/*/memory/`) y tus `CLAUDE.md` de `~/.claude`. Esta página es para ir un paso más allá: que compare
+tus notas con el código de tus proyectos, que sume otras carpetas de documentos o que cambie algo de lo que hace.
+
+## Dónde va el `config.json`
+
+En la carpeta de datos de Neuromapa. Si no elegiste otra en las opciones del plugin, es:
+
+- Windows: `C:\Users\<tu usuario>\.claude\plugins\data\neuromapa-neuromapa\config.json`
+- Mac y Linux: `~/.claude/plugins/data/neuromapa-neuromapa/config.json`
+
+Si no existe, crealo. Después de cambiarlo, abrí el mapa con `/neuromapa:abrir --reiniciar`: el mapa lee la
+configuración al arrancar (la consola y los hooks, en cambio, la leen cada vez).
+
+## Que compare tus notas con el código
+
+Con un bloque por proyecto, el médico revisa además los `archivo:línea` que se corrieron, los commits que no existen y
+las notas que dicen que algo no anda cuando un commit posterior parece haberlo arreglado.
+
+```json
+{
+  "usuario": "Ana",
+  "proyectos": [
+    {
+      "raiz": "C:/Users/Ana/proyectos/tienda",
+      "alias": "tienda",
+      "codigo": ["C:/Users/Ana/proyectos/tienda/src"],
+      "extensiones": ["js", "ts"]
+    }
+  ]
+}
+```
+
+| Campo | Qué es |
+|---|---|
+| `usuario` | Tu nombre, para los textos («lo decide...»). |
+| `raiz` | La carpeta del proyecto. Si usa git, la carpeta donde está `.git`: si no, los commits no se pueden comprobar. |
+| `alias` | Un nombre corto para el proyecto. |
+| `codigo` | Las carpetas con el código contra el que se comparan las notas. |
+| `extensiones` | Los tipos de archivo de ese código. |
+
+Las rutas van con `/` aunque estés en Windows (así no hay que escribir `\\`), y pueden ser relativas a la carpeta del
+`config.json`.
+
+## Otras cosas que se pueden cambiar
+
+| Campo | Qué hace |
+|---|---|
+| `fuentes` | Las carpetas de notas, cada una un grupo del mapa. **Ojo:** si lo ponés, reemplaza a las de fábrica; tenés que volver a listar la memoria de Claude Code además de lo que sumes. El ejemplo de la [demo](https://github.com/lumiel777/neuromapa/blob/main/demo/config.json) muestra cómo. |
+| `lobulos` | El nombre de cada lóbulo del cerebro. |
+| `freno` | Que pregunte antes de lanzar agentes cuando los de un chat ya gastaron muchos tokens en la última hora. |
+| `dormir_con_claude` | Que el repaso de la noche también le pregunte a Claude, con un tope en dólares por día (hasta 20). Apagado de fábrica. |
+| `aprender` | `false` para que no aprenda de tu uso. |
+| `borrar_registros_dias` | A cuántos días se borran los registros viejos del mapa (90 de fábrica; 0 es nunca). |
+| `sensibles` | Nombres de carpetas o archivos con claves de tus proyectos, que se suman a la lista de fábrica: nunca se nombran ni se indexan. Por ejemplo `["_firmas", "servidor.ini"]`. |
+
+Cada campo, con todo el detalle, en
+[cómo funciona por dentro](https://github.com/lumiel777/neuromapa/blob/main/docs/como-funciona.md#configjson).
+
+## Cifras de control (`hechos.json`)
+
+Si una nota dice un número que se puede contar en el disco («la API tiene 6 módulos»), el médico puede avisar el día
+que deje de ser cierto. Pedile a Claude que proponga algunos («proponé cifras de control para mis notas») y aprobá los
+que te sirvan.
+
+## Comprobar que quedó bien
+
+Corré `/neuromapa:salud`. Si el `config.json` tiene un error, lo dice; si un proyecto no tiene git en su `raiz`,
+también.

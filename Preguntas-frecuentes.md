@@ -1,0 +1,57 @@
+# Preguntas frecuentes
+
+### ¿Neuromapa cambia mis notas?
+
+No. Solo las lee. Cuando encuentra un problema se lo cuenta a Claude, y es Claude quien las arregla si vos se lo
+pedís. Hasta el repaso de la noche solo **propone**: se aplica lo que apruebes.
+
+### ¿Manda algo a internet?
+
+No. No tiene telemetría ni servidor propio, y el mapa anda sin conexión. Lo único que sale es lo que Claude lee en tu
+charla, como cualquier archivo que Claude abre. Más en [Privacidad](Privacidad).
+
+### ¿Cuesta plata?
+
+Neuromapa es gratis y de código abierto. Lo que gasta tokens es Claude: la pista suma unos 800 a 900 tokens por
+pedido, y en las mediciones Claude igual gastó algo menos en total, porque busca menos. El repaso de la noche con
+Claude (apagado de fábrica) gasta de tu cuenta hasta el tope por día que elijas.
+
+### ¿Tengo que dejar el mapa abierto?
+
+No. Los avisos, la pista, el historial y lo que aprende andan con el mapa cerrado. El mapa es para mirar.
+
+### ¿Funciona con varios proyectos?
+
+Sí. Lee la memoria de cada proyecto donde abriste Claude Code. Para que también compare las notas con el código,
+sumá tus proyectos al `config.json` (ver [Configurar tus proyectos](Configurar-tus-proyectos)).
+
+### ¿Y si recién empiezo con Claude Code?
+
+El mapa va a estar casi vacío: se llena a medida que Claude guarda memoria mientras trabajás. Para ver cómo se ve con
+notas, probá `/neuromapa:abrir --demo`.
+
+### ¿Anda en Windows, Mac y Linux?
+
+Sí, con Python 3.10 o más nuevo. Las pruebas automáticas corren en los tres cada semana. En Windows anda con Git Bash
+o sin él (con PowerShell). En una Mac de verdad todavía no se probó: si lo usás en Mac, contanos.
+
+### ¿Anda en el modo Chat de la app de escritorio de Claude?
+
+Ahí los hooks no corren, así que el plugin no ve esas charlas ni les pasa la pista. Hay un conector opcional que les da
+tus notas en solo lectura y hace que se vean en el mapa; se suma a mano (ver
+[cómo funciona](https://github.com/lumiel777/neuromapa/blob/main/docs/como-funciona.md#conector-para-la-app-de-escritorio-de-claude-opcional)).
+
+### ¿Puedo mostrar el mapa en un video o una captura?
+
+Sí, sin enseñar tus notas: modo anónimo (`A`) y modo cine (`C`) juntos, o la copia del botón «Sin notas». Nunca
+compartas `cerebro.html`. Ver [El mapa](El-mapa#mostrarlo-sin-enseñar-tus-notas).
+
+### ¿Cómo lo desinstalo?
+
+Con dos comandos (ver [Instalar](Instalar#desinstalar)). Tus notas no se tocan.
+
+### Encontré un error o tengo una idea
+
+Abrí un [issue](https://github.com/lumiel777/neuromapa/issues): hay plantillas para errores, ideas e informes de
+prueba. Si es un problema de seguridad, no lo abras en público: mirá
+[SECURITY.md](https://github.com/lumiel777/neuromapa/blob/main/SECURITY.md).

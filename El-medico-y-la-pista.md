@@ -1,0 +1,79 @@
+# El médico y la pista
+
+Neuromapa hace dos trabajos con tus notas: las **revisa** (el médico) y le **pasa a Claude lo justo** en cada pedido
+(la pista). Ninguno de los dos cambia tus notas.
+
+## El médico (`/neuromapa:salud`)
+
+Revisa:
+
+- enlaces a notas que ya no existen y rutas a archivos que se borraron;
+- notas que nadie nombra, memorias repetidas o que el índice (`MEMORY.md`) no lista, y encabezados incompletos;
+- si tu `MEMORY.md` se pasa de lo que Claude lee al arrancar (las primeras 200 líneas o 25 KB): dice desde qué
+  línea Claude ya no lo ve.
+
+Si sumás tus proyectos (ver [Configurar tus proyectos](Configurar-tus-proyectos)), también compara las notas con el
+código:
+
+- un `archivo:línea` que se corrió porque cambió el código;
+- un commit citado que no existe;
+- una nota que dice que algo no anda cuando un commit posterior parece haberlo arreglado;
+- y las cifras que anotes en `hechos.json` (por ejemplo, «la API tiene 12 rutas»), el día que dejen de ser
+  ciertas.
+
+**Puede equivocarse.** Por eso separa los «avisos» (problemas concretos) de lo que es «para revisar» (sospechas). Si
+comprobaste una sospecha y la nota está bien, pedile a Claude que la descarte («descartá ese aviso»): deja de salir y
+vuelve solo si ese renglón cambia.
+
+### El repaso de la noche
+
+Una vez por día, con el primer pedido, Neuromapa repasa tus notas en segundo plano y **propone** arreglos: un
+`archivo:línea` que se corrió cuando sabe la línea nueva, o una cifra que cambió. No toca nada: avisa una sola vez y
+Claude te los muestra («¿qué propone el repaso de la noche?»). Se aplica solo lo que vos apruebes.
+
+Si querés, el repaso también puede preguntarle a Claude si algo ya quedó resuelto en el código y buscar notas que se
+contradicen. Viene apagado porque gasta de tu cuenta, con un tope por día que elegís vos (`dormir_con_claude` en el
+`config.json`, hasta 20 dólares).
+
+## La pista (el contexto automático)
+
+Cuando está prendido (ver [Primeros pasos](Primeros-pasos#el-contexto-automático)), en cada pedido Neuromapa busca en
+tus notas y le pasa a Claude un aviso corto:
+
+- **Para leer primero**: las notas que más tienen que ver, con el tramo justo y la frase que coincide.
+- **Decisiones y reglas anotadas** que tocan el pedido.
+- **Para comprobar en el código**: hasta 3 archivos que esas notas nombran, para que Claude mire el código de hoy antes
+  de responder.
+
+No repite lo que Claude ya tiene cargado (tu `CLAUDE.md`, tu `MEMORY.md`, lo que ese chat ya leyó), y si el pedido no
+tiene que ver con tus notas, no agrega nada. Si una nota tiene un dato viejo comprobado, va detrás de las limpias.
+
+**Por qué ayuda:** Claude no tiene que buscar a ciegas lo que ya está anotado. En la última medición, con la pista
+contestó mejor (de 6,4 a 7,0 sobre 10) y gastó algo menos. El detalle está en el
+[README](https://github.com/lumiel777/neuromapa#lo-que-se-midió).
+
+## Lo que aprende
+
+Como un cerebro: lo que se usa junto se conecta y lo que no se repite se olvida (a la mitad cada 14 días).
+
+- Se fija qué archivos se abren juntos y si las notas que recomendó se leyeron después.
+- Con eso suma a la pista el código que se suele abrir con esas notas y la nota que se suele leer junto.
+- Arranca sabiendo algo, gracias a las charlas que Claude Code ya tenía guardadas: de ellas saca solo qué archivos se
+  usaron juntos, nunca lo que dicen.
+- Cada uno aprende en su computadora, de su propio uso. Se apaga con `"aprender": false` en el `config.json`.
+
+## Que nada se pierda
+
+- **El historial**: cada vez que cambia una nota de la memoria, Neuromapa guarda una versión (con git, en su carpeta de
+  datos, sin tocar tus notas). Si algo se borró, Claude lo encuentra («¿cuándo se borró lo de...?»).
+- **Las charlas viejas**: lo que se habló y nunca se anotó también se puede buscar («¿qué hablamos sobre...?»). Lee
+  solo tus mensajes y los de Claude, no guarda copia y tapa lo que parece una clave antes de mostrarlo.
+
+## Los avisos automáticos
+
+Aunque el contexto automático esté apagado, Neuromapa le avisa a Claude cuando:
+
+- crea una memoria parecida a otra que ya existe;
+- dos chats editan el mismo archivo con pocos minutos de diferencia;
+- escribe en una nota un enlace a otra que no existe;
+- aparece un problema nuevo en tus notas (una vez por chat).
