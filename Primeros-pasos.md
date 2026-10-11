@@ -58,6 +58,11 @@ hace falta saber los comandos: pedíselo con tus palabras.
 |---|---|
 | «¿Qué hablamos sobre el login la semana pasada?» | `neuromapa --charlas`: busca en las charlas viejas lo que se habló y nunca se anotó |
 | «¿Cuándo se borró lo del servidor de pruebas de la memoria?» | `neuromapa --historial`: cada versión de tus notas queda guardada |
+| «¿Qué decía esta nota antes? ¿Desde cuándo es así?» | `neuromapa --cambios`: qué dato cambió y cuándo, sacado de ese historial |
+| «¿Qué sabíamos de esto la semana pasada?» | `neuromapa --sobre "tema" --al 6/10`: la memoria como estaba ese día |
+| «¿Qué tengo pendiente?» | `neuromapa --pendientes`: lo que tus notas dicen que falta probar, decidir o hacer |
+| «Esta nota está muy larga, partila» | `neuromapa --partir`: muestra el plan y lo hace solo con tu OK |
+| «¿Qué notas convendría pasar a regla o a skill?» | `neuromapa --reglas` y `--recetas` (escriben solo si lo confirmás) |
 | «¿Qué aprendiste de mi forma de trabajar?» | `neuromapa --aprendido` |
 | «Olvidate de que ese archivo va con esa nota» | `neuromapa --olvidar` |
 | «¿Qué propone el repaso de la noche?» | `neuromapa --propuestas` (y `--aplicar` solo lo que vos apruebes) |

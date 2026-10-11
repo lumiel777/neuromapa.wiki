@@ -25,6 +25,9 @@ Además:
 - **Por qué eligió cada nota.** Cuando el contexto automático le pasa notas a Claude, cada rayo sale de un color según
   el motivo: tus palabras, un índice que la nombra o lo aprendido.
 - **«Lo que aprendió»** muestra qué está uniendo mientras Claude trabaja.
+- **«Grupos / Proyectos»**, arriba del mapa, elige con qué se pinta cada nota: el color de su grupo o el del proyecto
+  al que pertenece. La lista «Proyectos», a la izquierda, los prende y apaga, y la ficha de cada nota dice de cuál es.
+  Aparece cuando hay más de un proyecto.
 
 ## Moverse
 

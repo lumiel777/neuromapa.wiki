@@ -11,7 +11,9 @@ It also:
   your projects, `file:line` references that moved and commits that don't exist;
 - **finds what you already know** (`/neuromapa:sobre topic`): which notes to read first, outdated facts, recorded
   decisions and the code those notes cite, so Claude checks it before answering;
-- **learns from your use**: files and notes used together get connected, and what isn't used fades away.
+- **learns from your use**: files and notes used together get connected, and what isn't used fades away;
+- **helps keep the memory tidy**: it can split a note that got too long, list what your notes say is still pending, and
+  tell you what a note said before and when it changed. It shows the plan first and writes only with your OK.
 
 Everything runs on your computer. There is no telemetry and no server of its own.
 

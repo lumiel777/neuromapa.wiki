@@ -40,6 +40,8 @@ las notas que dicen que algo no anda cuando un commit posterior parece haberlo a
 | `alias` | Un nombre corto para el proyecto. |
 | `codigo` | Las carpetas con el código contra el que se comparan las notas. |
 | `extensiones` | Los tipos de archivo de ese código. |
+| `nombre` | Opcional: cómo se llama el proyecto en el mapa (si no, el alias). |
+| `color` | Opcional: su color en la vista «Proyectos» del mapa (`#RRGGBB`; si no, uno fijo por orden). |
 
 Las rutas van con `/` aunque estés en Windows (así no hay que escribir `\\`), y pueden ser relativas a la carpeta del
 `config.json`.
@@ -52,6 +54,7 @@ Las rutas van con `/` aunque estés en Windows (así no hay que escribir `\\`), 
 | `lobulos` | El nombre de cada lóbulo del cerebro. |
 | `freno` | Que pregunte antes de lanzar agentes cuando los de un chat ya gastaron muchos tokens en la última hora. |
 | `dormir_con_claude` | Que el repaso de la noche también le pregunte a Claude, con un tope en dólares por día (hasta 20). Apagado de fábrica. |
+| `partir_sola` | `true` para que el repaso de cada día parta sola las memorias que están por llenarse (ver [El médico y la pista](El-medico-y-la-pista#ordenar-la-memoria)). Apagado de fábrica. |
 | `aprender` | `false` para que no aprenda de tu uso. |
 | `borrar_registros_dias` | A cuántos días se borran los registros viejos del mapa (90 de fábrica; 0 es nunca). |
 | `sensibles` | Nombres de carpetas o archivos con claves de tus proyectos, que se suman a la lista de fábrica: nunca se nombran ni se indexan. Por ejemplo `["_firmas", "servidor.ini"]`. |

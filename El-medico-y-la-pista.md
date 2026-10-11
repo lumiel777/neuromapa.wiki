@@ -9,6 +9,7 @@ Revisa:
 
 - enlaces a notas que ya no existen y rutas a archivos que se borraron;
 - notas que nadie nombra, memorias repetidas o que el índice (`MEMORY.md`) no lista, y encabezados incompletos;
+- memorias que están por pasar lo que Claude lee de una vez (o que ya no entran), y notas de archivo que no lo dicen;
 - si tu `MEMORY.md` se pasa de lo que Claude lee al arrancar (las primeras 200 líneas o 25 KB): dice desde qué
   línea Claude ya no lo ve.
 
@@ -65,9 +66,25 @@ Como un cerebro: lo que se usa junto se conecta y lo que no se repite se olvida 
 ## Que nada se pierda
 
 - **El historial**: cada vez que cambia una nota de la memoria, Neuromapa guarda una versión (con git, en su carpeta de
-  datos, sin tocar tus notas). Si algo se borró, Claude lo encuentra («¿cuándo se borró lo de...?»).
+  datos, sin tocar tus notas). Si algo se borró, Claude lo encuentra («¿cuándo se borró lo de...?»). También puede
+  decirte qué decía una nota antes y desde cuándo cambió («¿qué decía antes?»), o responder con la memoria como estaba
+  un día («¿qué sabíamos de esto el 6/10?»).
 - **Las charlas viejas**: lo que se habló y nunca se anotó también se puede buscar («¿qué hablamos sobre...?»). Lee
   solo tus mensajes y los de Claude, no guarda copia y tapa lo que parece una clave antes de mostrarlo.
+
+## Ordenar la memoria
+
+Cuando la memoria crece, Neuromapa ayuda a ordenarla. Todo esto muestra primero lo que haría y escribe recién con tu
+OK; antes guarda una copia de cómo estaba.
+
+- **Partir una nota larga** («esta nota está muy larga, partila»): pasa lo viejo a una nota de archivo sin perder un
+  renglón, y deja anotado a dónde fue.
+- **Cambiarle el nombre a una nota** sin romper los enlaces que la nombran.
+- **Partir sola** (apagado de fábrica): con `partir_sola` en el `config.json`, el repaso de cada día parte las memorias
+  que están por llenarse y te avisa. Es lo único que escribe sin preguntarte, y lo prendés vos.
+- **Lo pendiente** («¿qué tengo pendiente?»): junta lo que tus notas dicen que falta probar, decidir o hacer.
+- **Reglas y skills**: propone qué memorias convienen como regla de una carpeta (Claude Code la carga sola al tocar un
+  archivo de ahí) y qué «cómo se hace» puede ser una skill. Las escribe solo si lo confirmás.
 
 ## Los avisos automáticos
 
