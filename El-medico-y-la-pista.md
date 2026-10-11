@@ -53,6 +53,27 @@ tiene que ver con tus notas, no agrega nada. Si una nota tiene un dato viejo com
 contestó mejor (de 6,4 a 7,0 sobre 10) y gastó algo menos. El detalle está en el
 [README](https://github.com/lumiel777/neuromapa#lo-que-se-midió).
 
+### Preguntas que responde cada nota
+
+A veces uno pregunta con palabras distintas a las de la nota. Para eso, una nota puede decir qué preguntas responde,
+en una línea de su encabezado:
+
+```
+---
+name: sacar-una-version
+description: Pasos para publicar una versión nueva
+preguntas: ¿cómo saco una versión? ¿qué tengo que subir antes de publicar?
+---
+```
+
+La puede escribir Claude cuando guarda la nota; no cuesta nada. También sirven las preguntas de las fichas
+(`neuromapa --fichas 2` le pide a Claude una ficha por nota, con un tope de gasto en dólares).
+
+Las preguntas solo ordenan: entre las notas que ya tienen que ver con el pedido, sube la que dice responderlo. No
+agregan notas ni hacen que aparezca una pista donde antes no había. Con las notas del autor, la nota correcta pasó a
+aparecer en 130 de 177 preguntas de prueba (antes 119). Se apaga con `"ordenar_con_preguntas": false` en el
+`config.json`.
+
 ## Lo que aprende
 
 Como un cerebro: lo que se usa junto se conecta y lo que no se repite se olvida (a la mitad cada 14 días).
