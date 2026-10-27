@@ -2,7 +2,7 @@
 
 **Claude Code's memory as a live 3D brain.** Neuromapa gathers the notes Claude Code keeps about your projects
 (`~/.claude/projects/*/memory/`, your `CLAUDE.md` files and any documents you choose) and draws them as a brain: each
-note is a neuron, and each time a note mentions another one, a connection. While Claude works, you see what it reads
+note is a shape, and each time a note mentions another one, a connection. While Claude works, you see what it reads
 and edits, in which chat, and which agents it launched.
 
 It also:

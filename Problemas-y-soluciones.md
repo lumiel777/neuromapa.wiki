@@ -1,5 +1,9 @@
 # Problemas y soluciones
 
+Antes que nada, `neuromapa chequeo` (o `bin\neuromapa.cmd chequeo` en Windows) revisa la instalación: Python, la
+configuración, si encuentra notas, si los hooks están puestos y anotan, si Claude recibe la pista, el mapa, git, los
+permisos y Codex. Dice qué falta y cómo arreglarlo, sin cambiar nada.
+
 ### Al abrir Claude Code dice que falta Python
 
 Neuromapa necesita Python 3.10 o más nuevo y, si no lo encuentra, avisa con el enlace y no hace nada más.

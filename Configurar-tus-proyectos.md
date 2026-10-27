@@ -50,11 +50,12 @@ Las rutas van con `/` aunque estés en Windows (así no hay que escribir `\\`), 
 
 | Campo | Qué hace |
 |---|---|
-| `fuentes` | Las carpetas de notas, cada una un grupo del mapa. **Ojo:** si lo ponés, reemplaza a las de fábrica; tenés que volver a listar la memoria de Claude Code además de lo que sumes. El ejemplo de la [demo](https://github.com/lumiel777/neuromapa/blob/main/demo/config.json) muestra cómo. |
-| `lobulos` | El nombre de cada lóbulo del cerebro. |
+| `fuentes` | Las carpetas de notas, cada una un grupo del mapa. **Ojo:** si lo ponés, reemplaza a las de fábrica; tenés que volver a listar la memoria de Claude Code además de lo que sumes. El ejemplo de la [demo](https://github.com/lumiel777/neuromapa/blob/main/demo/config.json) muestra cómo. Para sumar una bóveda de Obsidian (qué entiende de ella y cómo sacarla del aviso de notas huérfanas con `"huerfanas": false`), ver [Neuromapa y Obsidian](https://github.com/lumiel777/neuromapa/blob/main/docs/obsidian.md). |
+| `lobulos` | Qué dice la ayuda del mapa de cada lóbulo del cerebro (en el dibujo, cada zona lleva solo el nombre del lóbulo y, debajo, el de sus grupos). |
 | `freno` | Que pregunte antes de lanzar agentes cuando los de un chat ya gastaron muchos tokens en la última hora. |
 | `dormir_con_claude` | Que el repaso de la noche también le pregunte a Claude, con un tope en dólares por día (hasta 20). Apagado de fábrica. |
-| `partir_sola` | `true` para que el repaso de cada día parta sola las memorias que están por llenarse (ver [El médico y la pista](El-medico-y-la-pista#ordenar-la-memoria)). Apagado de fábrica. |
+| `partir_sola` | `true` para que el repaso de cada día parta sola las memorias que están por llenarse y junte en un renglón del índice las historias de una misma nota (ver [El médico y la pista](El-medico-y-la-pista#ordenar-la-memoria)). Apagado de fábrica. |
+| `indice_meta_kb` | Tu meta de tamaño para `MEMORY.md`, en KB (hasta 25, lo que Claude lee al arrancar): el médico avisa cuando la pasa. Sin este campo avisa recién cerca de los 19 KB. |
 | `aprender` | `false` para que no aprenda de tu uso. |
 | `borrar_registros_dias` | A cuántos días se borran los registros viejos del mapa (90 de fábrica; 0 es nunca). |
 | `sensibles` | Nombres de carpetas o archivos con claves de tus proyectos, que se suman a la lista de fábrica: nunca se nombran ni se indexan. Por ejemplo `["_firmas", "servidor.ini"]`. |

@@ -1,7 +1,7 @@
 # Neuromapa
 
 **La memoria de Claude Code como un cerebro 3D en vivo.** Neuromapa junta las notas que Claude guarda de tus
-proyectos y las dibuja como un cerebro: cada nota es una neurona y cada vez que una nota nombra a otra, una conexión.
+proyectos y las dibuja como un cerebro: cada nota es una figura y cada vez que una nota nombra a otra, una conexión.
 Mientras Claude trabaja, ves qué lee y qué toca. Además revisa tus notas y avisa cuáles quedaron viejas, y le pasa a
 Claude lo que ya sabe antes de que lo vuelva a averiguar.
 

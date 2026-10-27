@@ -11,7 +11,8 @@ el navegador comprueba antes de usarlas.
   cuenta**. Cuando encuentra un problema, se lo cuenta a Claude, y es Claude quien puede arreglarlo si vos se lo pedís.
   El repaso de la noche solo propone arreglos: cambia una nota recién cuando aprobás ese arreglo. Partir una nota larga
   o cambiarle el nombre muestra primero el plan y escribe recién con tu OK, con una copia de cómo estaba. Lo único que
-  puede escribir sin preguntarte lo prendés vos: `partir_sola`, que viene apagado.
+  puede escribir sin preguntarte lo prendés vos: `partir_sola`, que viene apagado (parte las memorias que están por
+  llenarse y junta en un renglón del índice las historias de una misma nota, siempre con copia y aviso).
 - **Las charlas que guarda Claude Code**, para contar tokens y errores y para aprender qué archivos se usan juntos. No
   las copia ni las manda a ningún lado. Al aprender saca solo qué archivos se leyeron o editaron juntos, nunca lo que
   dicen.

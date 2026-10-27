@@ -8,7 +8,9 @@ Neuromapa hace dos trabajos con tus notas: las **revisa** (el médico) y le **pa
 Revisa:
 
 - enlaces a notas que ya no existen y rutas a archivos que se borraron;
-- notas que nadie nombra, memorias repetidas o que el índice (`MEMORY.md`) no lista, y encabezados incompletos;
+- notas que nadie nombra (una carpeta de notas sueltas, como una bóveda de Obsidian, se saca de este aviso con
+  `"huerfanas": false` en su fuente), memorias repetidas o que el índice (`MEMORY.md`) no lista, y encabezados
+  incompletos;
 - memorias que están por pasar lo que Claude lee de una vez (o que ya no entran), y notas de archivo que no lo dicen;
 - si tu `MEMORY.md` se pasa de lo que Claude lee al arrancar (las primeras 200 líneas o 25 KB): dice desde qué
   línea Claude ya no lo ve.
@@ -25,6 +27,11 @@ código:
 **Puede equivocarse.** Por eso separa los «avisos» (problemas concretos) de lo que es «para revisar» (sospechas). Si
 comprobaste una sospecha y la nota está bien, pedile a Claude que la descarte («descartá ese aviso»): deja de salir y
 vuelve solo si ese renglón cambia.
+
+**Para que no abrume**, si una nota tiene varios del mismo tipo (por ejemplo, diecisiete `archivo:línea` corridos),
+van en un solo renglón con cuántos son y en qué renglones de la nota, y primero las notas que la pista más usa. Si el
+repaso de la noche ya tiene el arreglo listo, ese renglón lo dice, con los números para aplicarlo. Para verlos uno
+por uno: `--salud --todo`.
 
 ### El repaso de la noche
 
@@ -70,8 +77,8 @@ La puede escribir Claude cuando guarda la nota; no cuesta nada. También sirven 
 (`neuromapa --fichas 2` le pide a Claude una ficha por nota, con un tope de gasto en dólares).
 
 Las preguntas solo ordenan: entre las notas que ya tienen que ver con el pedido, sube la que dice responderlo. No
-agregan notas ni hacen que aparezca una pista donde antes no había. Con las notas del autor, la nota correcta pasó a
-aparecer en 130 de 177 preguntas de prueba (antes 119). Se apaga con `"ordenar_con_preguntas": false` en el
+agregan notas ni hacen que aparezca una pista donde antes no había. Con las notas del autor, todas con sus preguntas, la nota
+correcta pasó a aparecer en 124 de 177 preguntas de prueba (antes 118) y a salir primera en 88 (antes 83). Se apaga con `"ordenar_con_preguntas": false` en el
 `config.json`.
 
 ## Lo que aprende
@@ -102,7 +109,9 @@ OK; antes guarda una copia de cómo estaba.
   renglón, y deja anotado a dónde fue.
 - **Cambiarle el nombre a una nota** sin romper los enlaces que la nombran.
 - **Partir sola** (apagado de fábrica): con `partir_sola` en el `config.json`, el repaso de cada día parte las memorias
-  que están por llenarse y te avisa. Es lo único que escribe sin preguntarte, y lo prendés vos.
+  que están por llenarse y te avisa. También cuida el índice: si una nota tiene sus historias en renglones sueltos de
+  `MEMORY.md`, los junta en uno («Nota, historias (archivo): [1](…) …; [2](…) …») sin cambiar lo que dice cada uno. Es
+  lo único que escribe sin preguntarte, y lo prendés vos.
 - **Lo pendiente** («¿qué tengo pendiente?»): junta lo que tus notas dicen que falta probar, decidir o hacer.
 - **Reglas y skills**: propone qué memorias convienen como regla de una carpeta (Claude Code la carga sola al tocar un
   archivo de ahí) y qué «cómo se hace» puede ser una skill. Las escribe solo si lo confirmás.
@@ -114,4 +123,6 @@ Aunque el contexto automático esté apagado, Neuromapa le avisa a Claude cuando
 - crea una memoria parecida a otra que ya existe;
 - dos chats editan el mismo archivo con pocos minutos de diferencia;
 - escribe en una nota un enlace a otra que no existe;
+- deja en el índice (`MEMORY.md`) un renglón de más de 220 letras para una sola nota: ese archivo se carga entero al
+  empezar cada charla, y con renglones largos entran menos notas;
 - aparece un problema nuevo en tus notas (una vez por chat).

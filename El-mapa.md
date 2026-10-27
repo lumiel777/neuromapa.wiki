@@ -6,7 +6,8 @@ Se abre con `/neuromapa:abrir`. La tecla `?` muestra esta misma ayuda adentro de
 
 | Qué | Qué es |
 |---|---|
-| **Neurona** | Cada punto es una nota. Con un clic la abrís. |
+| **Nota** | Cada figura es una nota. La forma dice de qué tipo es (la ayuda, `?`, muestra cada una) y el tamaño, cuántas conexiones tiene. Las más conectadas llevan el nombre al lado; las demás lo muestran al acercarte o al pasar el ratón. Con un clic la abrís. |
+| **Tejido** | Los puntitos y las ramas que no son figuras son el tejido del cerebro: de adorno, no son notas. |
 | **Conexión** | Dos notas unidas. Cada tipo tiene su trazo: una nota que enlaza a otra o la nombra, un índice (`MEMORY.md`) que la lista, dos notas que nombran los mismos archivos, dos que parecen hablar de lo mismo sin nombrarse, y más; la ayuda (`?`) los muestra todos. |
 | **Aprendida** | Dos notas que se usan juntas en el trabajo real. Si ya estaban conectadas, esa conexión se engrosa, con cuentitas de luz, y los pulsos corren más rápido por ella. Lo que no se repite se olvida. |
 | **Lóbulo** | Cada zona junta las notas de uno o más grupos (por ejemplo, la memoria de un proyecto). Su rótulo cuenta los toques de la última media hora. |
@@ -24,6 +25,10 @@ Además:
   escribiste, los agentes que lanzó y si está esperando tu OK.
 - **Por qué eligió cada nota.** Cuando el contexto automático le pasa notas a Claude, cada rayo sale de un color según
   el motivo: tus palabras, un índice que la nombra o lo aprendido.
+- **«Lo que hizo por vos»**, a la izquierda, debajo del buscador, cuenta los últimos 7 días: cuántas pistas le pasó a Claude, cuántas
+  sirvieron (después leyó una de esas notas o abrió un archivo que nombraban), cuántas notas recomendadas leyó y
+  cuántos problemas del médico se arreglaron, con la lista. Cuenta lo que pasó después de cada pista: no prueba que
+  sin ella no lo hubiera hecho igual.
 - **«Lo que aprendió»** muestra qué está uniendo mientras Claude trabaja.
 - **«Grupos / Proyectos»**, arriba del mapa, elige con qué se pinta cada nota: el color de su grupo o el del proyecto
   al que pertenece. La lista «Proyectos», a la izquierda, los prende y apaga, y la ficha de cada nota dice de cuál es.

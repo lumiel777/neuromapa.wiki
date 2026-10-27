@@ -42,6 +42,12 @@ Ahí los hooks no corren, así que el plugin no ve esas charlas ni les pasa la p
 tus notas en solo lectura y hace que se vean en el mapa; se suma a mano (ver
 [cómo funciona](https://github.com/lumiel777/neuromapa/blob/main/docs/como-funciona.md#conector-para-la-app-de-escritorio-de-claude-opcional)).
 
+### ¿Anda con Codex?
+
+En parte. Codex puede usar el mismo conector, y con un hook le llega la pista en cada pedido; las dos cosas se suman a
+mano (ver [cómo funciona](https://github.com/lumiel777/neuromapa/blob/main/docs/como-funciona.md#codex-opcional)).
+Lo que hace Codex en cada charla todavía no se ve en el mapa en vivo, y lo que Codex lee de tus notas va a OpenAI.
+
 ### ¿Puedo mostrar el mapa en un video o una captura?
 
 Sí, sin enseñar tus notas: modo anónimo (`A`) y modo cine (`C`) juntos, o la copia del botón «Sin notas». Nunca
