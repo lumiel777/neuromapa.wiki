@@ -19,6 +19,11 @@ Claude lo que ya sabe antes de que lo vuelva a averiguar.
 - **[Configurar tus proyectos](Configurar-tus-proyectos)**: para que también compare tus notas con el código.
 - **[Privacidad](Privacidad)**: qué lee, qué guarda y qué nunca hay que compartir.
 
+## Con otras herramientas
+
+- **[Obsidian](Obsidian)**: abrir la memoria de Claude en Obsidian, o sumar tu bóveda para que Claude la use.
+- **[GPT (Codex)](GPT-y-Codex)**: que Codex trabaje con las mismas notas que Claude.
+
 ## Si algo no anda
 
 - **[Preguntas frecuentes](Preguntas-frecuentes)**

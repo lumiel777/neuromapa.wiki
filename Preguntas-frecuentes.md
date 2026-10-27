@@ -45,8 +45,13 @@ tus notas en solo lectura y hace que se vean en el mapa; se suma a mano (ver
 ### ¿Anda con Codex?
 
 En parte. Codex puede usar el mismo conector, y con un hook le llega la pista en cada pedido; las dos cosas se suman a
-mano (ver [cómo funciona](https://github.com/lumiel777/neuromapa/blob/main/docs/como-funciona.md#codex-opcional)).
-Lo que hace Codex en cada charla todavía no se ve en el mapa en vivo, y lo que Codex lee de tus notas va a OpenAI.
+mano, paso a paso en [GPT (Codex)](GPT-y-Codex). Lo que hace Codex en cada charla todavía no se ve en el mapa en
+vivo, y lo que Codex lee de tus notas va a OpenAI.
+
+### ¿Sirve con Obsidian?
+
+Sí, de dos maneras: abrir la memoria de Claude como bóveda para leerla y editarla a mano, o sumar tu bóveda a
+Neuromapa para que Claude use tus notas. Las dos, con sus cuidados, en [Obsidian](Obsidian).
 
 ### ¿Puedo mostrar el mapa en un video o una captura?
 

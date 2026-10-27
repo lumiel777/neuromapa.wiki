@@ -10,6 +10,10 @@
 - [Configurar tus proyectos](Configurar-tus-proyectos)
 - [Privacidad](Privacidad)
 
+**Con otras herramientas**
+- [Obsidian](Obsidian) · [English](Obsidian-English)
+- [GPT (Codex)](GPT-y-Codex) · [English](GPT-and-Codex-English)
+
 **Ayuda**
 - [Preguntas frecuentes](Preguntas-frecuentes)
 - [Problemas y soluciones](Problemas-y-soluciones)

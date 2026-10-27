@@ -30,6 +30,12 @@ claude plugin install neuromapa@neuromapa
 Close and reopen Claude Code, then try `/neuromapa:abrir` (the map), `/neuromapa:salud` (the check-up) and
 `/neuromapa:sobre <topic>` (the search). `/neuromapa:abrir --demo` shows the map with made-up notes.
 
+## Guides in English
+
+- **[Neuromapa and Obsidian](Obsidian-English)**: open Claude's memory in Obsidian, or add your vault so Claude
+  uses it.
+- **[Neuromapa with GPT (Codex)](GPT-and-Codex-English)**: have Codex work with the same notes as Claude.
+
 ## More
 
 - The full [README in English](https://github.com/lumiel777/neuromapa/blob/main/README.en.md).
