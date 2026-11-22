@@ -30,6 +30,18 @@ claude plugin install neuromapa@neuromapa
 Close and reopen Claude Code, then try `/neuromapa:abrir` (the map), `/neuromapa:salud` (the check-up) and
 `/neuromapa:sobre <topic>` (the search). `/neuromapa:abrir --demo` shows the map with made-up notes.
 
+## Update
+
+```
+claude plugin marketplace update neuromapa
+claude plugin update neuromapa@neuromapa
+```
+
+Then close and reopen Claude Code: the new version only takes effect then. If the map was running, open it with
+`/neuromapa:abrir --reiniciar`, because the one still running has the old version. Your configuration and what it
+learned stay as they were. `claude plugin list` shows the installed version next to neuromapa, and the
+[CHANGELOG](https://github.com/lumiel777/neuromapa/blob/main/CHANGELOG.md) says what each version changed.
+
 ## Guides in English
 
 - **[Neuromapa and Obsidian](Obsidian-English)**: open Claude's memory in Obsidian, or add your vault so Claude
