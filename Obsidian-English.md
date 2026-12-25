@@ -107,8 +107,8 @@ its own.
 | `"historico": true` | Its paths, links and code references aren't checked | In an archive folder, old on purpose |
 
 You can add several sources from the same vault, one per folder (for example, `Projects` with `foco` and `Journal`
-with `registro`). [How it works](https://github.com/lumiel777/neuromapa/blob/main/docs/como-funciona.md#configjson)
-(in Spanish) explains every field.
+with `registro`). [How it works](https://github.com/lumiel777/neuromapa/blob/main/docs/how-it-works.md#configjson)
+explains every field.
 
 ### What it understands in your vault
 
@@ -155,7 +155,7 @@ work as a link target (`[[Note|alias]]` does).
 | A link is reported broken but works in Obsidian | Open an [issue](https://github.com/lumiel777/neuromapa/issues) with the link exactly as written |
 | The «Abrir en Obsidian» button doesn't appear | The folder must be a vault (have `.obsidian`): open it once in Obsidian |
 
-The full technical guide (in Spanish) is
-[docs/obsidian.md](https://github.com/lumiel777/neuromapa/blob/main/docs/obsidian.md). These improvements came from
+The full technical guide is
+[docs/obsidian.en.md](https://github.com/lumiel777/neuromapa/blob/main/docs/obsidian.en.md). These improvements came from
 issues [#2](https://github.com/lumiel777/neuromapa/issues/2) and [#3](https://github.com/lumiel777/neuromapa/issues/3),
 reported by iwoyeri with a 1,068-note vault.

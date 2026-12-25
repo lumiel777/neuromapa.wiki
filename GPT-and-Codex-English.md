@@ -120,5 +120,5 @@ and the facts that went stale. Paste it into the chat along with your question. 
 | It finds the wrong notes | Try the same request with `/neuromapa:sobre` in Claude Code: if it brings the same there, the note needs better words (a clearer `description` or `aliases`) |
 | Anything else | Open an [issue](https://github.com/lumiel777/neuromapa/issues) |
 
-Technical details (in Spanish):
-[How it works, «Codex (opcional)»](https://github.com/lumiel777/neuromapa/blob/main/docs/como-funciona.md#codex-opcional).
+Technical details:
+[How it works, «Codex (optional)»](https://github.com/lumiel777/neuromapa/blob/main/docs/how-it-works.md#codex-optional).

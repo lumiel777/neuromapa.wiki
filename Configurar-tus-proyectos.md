@@ -11,7 +11,7 @@ En la carpeta de datos de Neuromapa. Si no elegiste otra en las opciones del plu
 - Windows: `C:\Users\<tu usuario>\.claude\plugins\data\neuromapa-neuromapa\config.json`
 - Mac y Linux: `~/.claude/plugins/data/neuromapa-neuromapa/config.json`
 
-Si no existe, crealo. Después de cambiarlo, abrí el mapa con `/neuromapa:abrir --reiniciar`: el mapa lee la
+Si no existe, crealo a mano o corre `neuromapa init` desde la carpeta de un proyecto: propone ese proyecto y, si lo pides, el freno de agentes (apagado salvo que digas que sí), mezcla con tu `config.json` si ya tenías uno (antes deja una copia) y valida el resultado. Después de cambiarlo, abrí el mapa con `/neuromapa:abrir --reiniciar`: el mapa lee la
 configuración al arrancar (la consola y los hooks, en cambio, la leen cada vez).
 
 ## Que compare tus notas con el código
@@ -62,6 +62,29 @@ Las rutas van con `/` aunque estés en Windows (así no hay que escribir `\\`), 
 
 Cada campo, con todo el detalle, en
 [cómo funciona por dentro](https://github.com/lumiel777/neuromapa/blob/main/docs/como-funciona.md#configjson).
+
+## Dejar fuera carpetas y archivos (`.neuromapaignore`)
+
+Para que Neuromapa no mire una carpeta o un archivo (borradores, notas generadas, código copiado), escribe un archivo
+`.neuromapaignore` con un patrón por renglón. Se leen tres lugares: la carpeta de datos (es **global**: sus patrones
+valen para cualquier nota o código, en cualquier ruta), la raíz de cada proyecto del `config.json` y la raíz de cada
+carpeta de notas (estos dos solo valen dentro de su carpeta). Lo que coincida no sale en el mapa, ni en el buscador
+(`/neuromapa:sobre`), ni en los avisos del médico; un enlace a una nota excluida no se marca como roto.
+
+```
+borradores/
+*.gen.md
+legacy/viejo.md
+```
+
+- Los renglones vacíos y los que empiezan con `#` se ignoran.
+- `carpeta/` deja fuera esa carpeta; un nombre suelto o con `*` (`*.gen.md`) vale en cualquier nivel; con una `/` en
+  medio (`legacy/viejo.md`, `borradores/**`) cuenta desde la carpeta del archivo (en el global, contra el final de la
+  ruta). `*` no cruza carpetas (`src/*.md` no deja fuera `src/a/b.md`); `**` sí, y `a/**/b` acepta también `a/b`.
+  Da igual `/` o `\`; las mayúsculas solo se ignoran en Windows y Mac.
+- Máximo 500 patrones por archivo.
+- No se entiende `!patrón` para volver a incluir algo: esos renglones se saltan.
+- Un archivo ilegible o con basura no rompe nada. Los cambios se notan solos, como mucho en un segundo.
 
 ## Cifras de control (`hechos.json`)
 

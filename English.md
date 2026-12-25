@@ -50,7 +50,7 @@ learned stay as they were. `claude plugin list` shows the installed version next
 
 ## More
 
-- The full [README in English](https://github.com/lumiel777/neuromapa/blob/main/README.en.md).
+- The full [README in English](https://github.com/lumiel777/neuromapa/blob/main/README.md), plus [how it works](https://github.com/lumiel777/neuromapa/blob/main/docs/how-it-works.md) and [how to test it](https://github.com/lumiel777/neuromapa/blob/main/docs/testing.md).
 - The rest of this wiki is in Spanish: [Inicio](Home).
 - Problems: [open an issue](https://github.com/lumiel777/neuromapa/issues). Security problems go through
   [SECURITY.md](https://github.com/lumiel777/neuromapa/blob/main/SECURITY.md), not a public issue.
